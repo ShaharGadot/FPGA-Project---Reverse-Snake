@@ -58,6 +58,6 @@ We tried three ways to move the ghosts before settling on the final one:
 
 ## Credits
 
-The project was written by Shahar Gadot and Raz Carmeli. Most of the design was written together. Shahar wrote the in-game timer.
+Shahar Gadot and Raz Carmeli designed and wrote the game together, as equal partners. The in-game timer was written by Shahar.
 
 The course staff provided the VGA controller, the PLL, the sound unit, the keyboard interface and a starter project that the game was built on. Some files still carry the lab's header for that reason.
