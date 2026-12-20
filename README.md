@@ -1,10 +1,12 @@
-# Reverse Snake: an FPGA arcade game
+# Ghost Hunter: a reverse snake game on an FPGA
 
 A snake game in reverse, written in SystemVerilog for a Cyclone V FPGA: the snake starts long, and the goal is to shrink it to zero. Final project of the Electrical Engineering Lab 1a course at the Technion (Spring 2026), done in a team of two.
 
-<!-- Add a photo of the game on the screen here, for example:
-![Gameplay](docs/images/gameplay.jpg)
--->
+![Title screen](docs/images/title_screen.jpg)
+
+| Level 1 | Level 2 | Level 3 |
+|---------|---------|---------|
+| ![Level 1](docs/images/level1.jpg) | ![Level 2](docs/images/level2.jpg) | ![Level 3](docs/images/level3.jpg) |
 
 ## The game
 
