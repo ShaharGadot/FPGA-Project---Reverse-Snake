@@ -1,11 +1,30 @@
-# Quartus junk folders
+# Quartus build output
 db/
 incremental_db/
 output_files/
+simulation/
+greybox_tmp/
+.qsys_edit/
 
-# Quartus generated report files
+# Quartus generated files
 *.rpt
+*.summary
 *.qws
 *.qarlog
+*.qar
+*.qdf
 *.bak
-*.qsf
+*.sof
+*.pof
+*.sld
+c5_pin_model_dump.txt
+qar_info.json
+
+# Restored archive copies
+*_restored/
+
+# Office temp files
+~$*
+
+# Lab handout (not ours to publish)
+תדריך*.docx
